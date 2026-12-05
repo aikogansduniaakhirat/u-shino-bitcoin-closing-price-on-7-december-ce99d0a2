@@ -1,0 +1,11 @@
+{
+  "name": "u-shino-bitcoin-closing-price-on-7-december-ce99d0a2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One exact Bitcoin daily close call for 7 December with one sentence of reasoning.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
